@@ -1,0 +1,6 @@
+{
+  "name": "Coconut Clicker",
+  "description": "Tap the coconut, earn coins, hire pets, buy upgrades, and rule the coconut empire in this beautiful and highly addictive incremental clicker game!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
